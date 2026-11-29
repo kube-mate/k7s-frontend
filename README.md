@@ -1,6 +1,6 @@
 # k7s-frontend
 
-React frontend for [k7s](https://github.com/yi-nology/k7s) — a Lens-style Kubernetes visual monitor.
+React frontend for [k7s](https://github.com/kube-mate/k7s) — a Lens-style Kubernetes visual monitor.
 
 ## Tech Stack
 
